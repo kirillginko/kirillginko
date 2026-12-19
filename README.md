@@ -2,7 +2,7 @@
 
 I'm a Full-Stack Software Developer, based in New York.
 
-I am currently building apps for IOS.
+I am currently building apps and music software for MacOS/iOS.
 
 💻 I like creating user friendly interactive websites using modern aesthetics and tools like Three.js, WebGL, and Framer.
 
