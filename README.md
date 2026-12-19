@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm a Full-Stack Software Developer, currently based in New York.
+I'm a Full-Stack Software Developer, based in New York.
 
 I am currently building apps for IOS.
 
